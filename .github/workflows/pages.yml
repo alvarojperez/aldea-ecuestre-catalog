@@ -26,7 +26,7 @@ jobs:
       - name: Preparar el sitio
         run: |
           mkdir -p _site
-          cp index.html styles.css app.js data.json qr-catalogo.png qr-poster.html q.html _site/
+          cp index.html styles.css app.js data.json qr-catalogo.png qr-poster.html qr.html _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

@@ -75,8 +75,8 @@ que funciona en cualquier hosting estático:
 ## Código QR
 
 El cartel imprimible con el código QR está en **`qr-poster.html`** y también
-en la dirección corta **`/q`** (`q.html`, mismo contenido; en GitHub Pages
-`/q` sirve `q.html`). Ábrelo en el navegador e imprímelo (o guárdalo como
+en la dirección corta **`/qr`** (`qr.html`, mismo contenido; en GitHub Pages
+`/qr` sirve `qr.html`). Ábrelo en el navegador e imprímelo (o guárdalo como
 PDF) para colocarlo en el centro. El QR apunta a la URL pública de arriba:
 si la dirección cambia, regenera el QR con esa URL y vuelve a imprimir el
 cartel (y actualiza las dos copias del cartel).

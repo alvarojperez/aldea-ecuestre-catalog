@@ -156,11 +156,11 @@ function cardHTML(i) {
       aria-label="${esc(i.nombre)}, código ${i.codigo}, ${fmtPrice(i.precio)}${i.vendido ? ", vendido" : ""}">
     <div class="card-top">
       <span class="card-cat"><span class="cat-dot" aria-hidden="true"></span>${esc(i.categoria)}</span>
-      <span class="card-top-right">${badge}<span class="code-chip">n.º ${i.codigo}</span></span>
+      ${badge ? `<span class="card-top-right">${badge}</span>` : ""}
     </div>
     <p class="card-name">${esc(i.nombre)}</p>
     ${i.marca ? `<p class="card-brand">${esc(i.marca)}</p>` : ""}
-    <div class="card-meta"><span class="card-price">${fmtPrice(i.precio)}</span></div>
+    <div class="card-meta"><span class="code-chip">n.º ${i.codigo}</span><span class="card-price">${fmtPrice(i.precio)}</span></div>
   </article>`;
 }
 

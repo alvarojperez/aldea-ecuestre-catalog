@@ -1,0 +1,5 @@
+# Cloudflare Pages (alternativa a GitHub Pages ya en uso)
+# Desplegar:  npx wrangler login && npx wrangler pages deploy . --project-name aldea-ecuestre-catalog
+name = "aldea-ecuestre-catalog"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-19"

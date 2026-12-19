@@ -1,0 +1,10 @@
+{
+  "name": "aldea-ecuestre-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Catálogo web del mercadillo de Aldea Ecuestre, sincronizado con Google Sheets",
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "dev": "node scripts/serve.mjs"
+  }
+}

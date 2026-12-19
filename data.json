@@ -1,0 +1,1743 @@
+{
+  "updatedAt": "2026-12-19T00:29:09.115Z",
+  "source": "google-sheets",
+  "count": 217,
+  "items": [
+    {
+      "codigo": 1,
+      "nombre": "Chaqueta competición",
+      "marca": "Amity",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 2,
+      "nombre": "Montura salto",
+      "marca": "Omega",
+      "precio": 320,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 3,
+      "nombre": "Cuello manta",
+      "marca": "Novadry",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 4,
+      "nombre": "Cabezada trabajo",
+      "marca": "JHL",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 5,
+      "nombre": "Cabezada trabajo",
+      "marca": "Zaldi",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 6,
+      "nombre": "Sudadero pony",
+      "marca": "Jackson",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 7,
+      "nombre": "Protectores manos",
+      "marca": "Equiguard",
+      "precio": 18,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 8,
+      "nombre": "Campanas",
+      "marca": "4Horses",
+      "precio": 7,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 9,
+      "nombre": "Protectores pies",
+      "marca": "Equiguard",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 10,
+      "nombre": "Campanas",
+      "marca": "Covalliero",
+      "precio": 7,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 11,
+      "nombre": "Cabezada cuadra",
+      "marca": "Bvertigo",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 12,
+      "nombre": "Máscara",
+      "marca": "Decathlon",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 13,
+      "nombre": "Cincha XpandGirth marrón",
+      "marca": "Marjoman",
+      "precio": 140,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 14,
+      "nombre": "Cincha XpandGirth negra",
+      "marca": "Marjoman",
+      "precio": 110,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 15,
+      "nombre": "Cincha Equi-soft + protector",
+      "marca": "Stübben",
+      "precio": 160,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 16,
+      "nombre": "Cincha doma",
+      "marca": "",
+      "precio": 40,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 17,
+      "nombre": "Soporte monturas",
+      "marca": "",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 18,
+      "nombre": "Cincha",
+      "marca": "Decathlon",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 19,
+      "nombre": "Protectores manos",
+      "marca": "Cortiñal",
+      "precio": 30,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 20,
+      "nombre": "Protectores pies",
+      "marca": "Cortiñal",
+      "precio": 30,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 21,
+      "nombre": "Cinchuelo asas marrón",
+      "marca": "",
+      "precio": 65,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 22,
+      "nombre": "Cinchuelo asas negro",
+      "marca": "",
+      "precio": 65,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 23,
+      "nombre": "Cinchuelo asas marrón grande",
+      "marca": "",
+      "precio": 65,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 24,
+      "nombre": "Bareback pad + cincha",
+      "marca": "",
+      "precio": 50,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 25,
+      "nombre": "Sudadero PVC",
+      "marca": "",
+      "precio": 18,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 26,
+      "nombre": "Monturero",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 27,
+      "nombre": "Vendas",
+      "marca": "LeMieux",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 28,
+      "nombre": "Sudadero alforjas",
+      "marca": "Fouganza",
+      "precio": 25,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 29,
+      "nombre": "Filete",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 30,
+      "nombre": "Filete",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 31,
+      "nombre": "Palillos",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 32,
+      "nombre": "Olivas",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 33,
+      "nombre": "Montura doma",
+      "marca": "Kieffer",
+      "precio": 320,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 34,
+      "nombre": "Olivas",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 35,
+      "nombre": "Olivas",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 36,
+      "nombre": "Llaves",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 37,
+      "nombre": "Estribos y acciones",
+      "marca": "",
+      "precio": 35,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 38,
+      "nombre": "Pasalenguas",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 39,
+      "nombre": "Portugués",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 40,
+      "nombre": "Filete",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 41,
+      "nombre": "Chaleco",
+      "marca": "Fouganza",
+      "precio": 40,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 42,
+      "nombre": "Chaleco M",
+      "marca": "Smart Rider",
+      "precio": 50,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 43,
+      "nombre": "Chaleco L",
+      "marca": "Smart Rider",
+      "precio": 50,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 44,
+      "nombre": "Bocado",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 45,
+      "nombre": "Pelham",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 46,
+      "nombre": "Pelham",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 47,
+      "nombre": "Pelham",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 48,
+      "nombre": "Pelham goma",
+      "marca": "",
+      "precio": 25,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 49,
+      "nombre": "Portugués",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 50,
+      "nombre": "Estribos",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 51,
+      "nombre": "Estribos",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 52,
+      "nombre": "Estribos",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 53,
+      "nombre": "Estribos",
+      "marca": "",
+      "precio": 12,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 54,
+      "nombre": "Cazuelas",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 55,
+      "nombre": "Botas caucho",
+      "marca": "",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 56,
+      "nombre": "Cabezada",
+      "marca": "Marjoman",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 57,
+      "nombre": "Pelota",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 58,
+      "nombre": "Alemanas",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 59,
+      "nombre": "Cabezada",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 60,
+      "nombre": "Vendas",
+      "marca": "Daslo",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 61,
+      "nombre": "Vendas",
+      "marca": "Daslo",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 62,
+      "nombre": "Campanas",
+      "marca": "Anky",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 63,
+      "nombre": "Manta",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 64,
+      "nombre": "Botas",
+      "marca": "",
+      "precio": 85,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 65,
+      "nombre": "Protector cola",
+      "marca": "Fouganza",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 66,
+      "nombre": "Espuelas",
+      "marca": "",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 67,
+      "nombre": "Protector viaje",
+      "marca": "",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 68,
+      "nombre": "Protector viaje",
+      "marca": "",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 69,
+      "nombre": "Campanas",
+      "marca": "",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 70,
+      "nombre": "Campanas",
+      "marca": "",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 71,
+      "nombre": "Protectores",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 72,
+      "nombre": "Protectores",
+      "marca": "",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 73,
+      "nombre": "Filete",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 74,
+      "nombre": "Bocado",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 75,
+      "nombre": "Filete",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 76,
+      "nombre": "Riendas",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 77,
+      "nombre": "Filete",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 78,
+      "nombre": "Riendas",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 79,
+      "nombre": "Cabezada y riendas",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 80,
+      "nombre": "Cabezada",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 81,
+      "nombre": "Cabezada doble y riendas",
+      "marca": "",
+      "precio": 30,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 82,
+      "nombre": "Montura New Kent y cincha",
+      "marca": "",
+      "precio": 100,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 83,
+      "nombre": "Chaleco anky",
+      "marca": "",
+      "precio": 30,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 84,
+      "nombre": "Chaleco esperado",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 85,
+      "nombre": "Pantalón esperado",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 86,
+      "nombre": "Sudadera Equithème",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 87,
+      "nombre": "Sudadera, BR",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 88,
+      "nombre": "Sudadera, esperado",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 89,
+      "nombre": "Cubo de concurso",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 90,
+      "nombre": "Cubo de concurso",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 91,
+      "nombre": "Caja de cepillos",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 92,
+      "nombre": "Red de forraje",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 93,
+      "nombre": "Red de Maya",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 94,
+      "nombre": "Máscara",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 95,
+      "nombre": "Protector de gel",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 96,
+      "nombre": "Funda fuganza",
+      "marca": "",
+      "precio": 3,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 97,
+      "nombre": "Elevador trasero",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 98,
+      "nombre": "Funda blanca de cincha",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 99,
+      "nombre": "Riendas fijas con goma",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 100,
+      "nombre": "Botas, ZMS",
+      "marca": "",
+      "precio": 40,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 101,
+      "nombre": "Protectores HKM manos",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 102,
+      "nombre": "Protectores HKM pies",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 103,
+      "nombre": "sudaderos técnicos de HAF Equitation",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 104,
+      "nombre": "Suero blanco, Salva cruz",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 105,
+      "nombre": "Sudadero de doma BR blanco",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 106,
+      "nombre": "Sudadero blanco H Z",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 107,
+      "nombre": "Suadero blanco, esperia",
+      "marca": "Walhausen",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 108,
+      "nombre": "Cazo verde",
+      "marca": "",
+      "precio": 1,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 109,
+      "nombre": "Cazo verde",
+      "marca": "",
+      "precio": 1,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 110,
+      "nombre": "Paños y vendas, equilibre rojos",
+      "marca": "",
+      "precio": 35,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 111,
+      "nombre": "Vendas blancas, W. W.",
+      "marca": "",
+      "precio": 18,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 112,
+      "nombre": "Orejeras BR grises",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 113,
+      "nombre": "Orejeras blancas Passier",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 114,
+      "nombre": "Orejeras, BR",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 115,
+      "nombre": "Orejeras beige",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 116,
+      "nombre": "Protectores azules, las 4 U",
+      "marca": "",
+      "precio": 25,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 117,
+      "nombre": "Protector de cola marrón",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 118,
+      "nombre": "Protector de cola verde",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 119,
+      "nombre": "Protector de cola azul con cincha",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 120,
+      "nombre": "Protector de cola azul con cincha",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 121,
+      "nombre": "protector de cola equitheme con cincha",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 122,
+      "nombre": "Protectores 4 U cuero más elástico",
+      "marca": "",
+      "precio": 80,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 123,
+      "nombre": "Protector de viaje con campanas 2 U",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 124,
+      "nombre": "Protectores de mano saldo",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 125,
+      "nombre": "Manta de verano roja zaldi 155",
+      "marca": "",
+      "precio": 30,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 126,
+      "nombre": "Manta box yute",
+      "marca": "Zaldi",
+      "precio": 25,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 127,
+      "nombre": "Manta polar riñonera",
+      "marca": "Decathlon",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 128,
+      "nombre": "Manta box burdeos",
+      "marca": "",
+      "precio": 25,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 129,
+      "nombre": "Manta secado morada",
+      "marca": "Horze",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 130,
+      "nombre": "Manta secado verde",
+      "marca": "Horze",
+      "precio": 25,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 131,
+      "nombre": "Manta secado polar azul",
+      "marca": "EQuest",
+      "precio": 30,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 132,
+      "nombre": "Manta exterior roja y gris",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 133,
+      "nombre": "Camisa nylon caballo",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 134,
+      "nombre": "Camisa nylon caballo",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 135,
+      "nombre": "Organizador colgante lona",
+      "marca": "Marjoman",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 136,
+      "nombre": "Fustero",
+      "marca": "Kerbl",
+      "precio": 2,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 137,
+      "nombre": "Pecho petral marrón",
+      "marca": "",
+      "precio": 25,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 138,
+      "nombre": "Pecho, petral negro",
+      "marca": "",
+      "precio": 25,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 139,
+      "nombre": "Pecho, petral negro",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 140,
+      "nombre": "Sudadero B R. Bordes azul cielo",
+      "marca": "BR",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 141,
+      "nombre": "Sudadero B R. Azul marino",
+      "marca": "BR",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 142,
+      "nombre": "Sudadero B R. Gris",
+      "marca": "BR",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 143,
+      "nombre": "Sudadero B R. Pistacho",
+      "marca": "BR",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 144,
+      "nombre": "Sudadero burdeos",
+      "marca": "Wicmoel",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 145,
+      "nombre": "Sudadero azul ribete rosa",
+      "marca": "HKM",
+      "precio": 25,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 146,
+      "nombre": "Sudadero turquesa",
+      "marca": "HKM",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 147,
+      "nombre": "Sudadero negro",
+      "marca": "Decatlon",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 148,
+      "nombre": "Sudadero marrón",
+      "marca": "Horze",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 149,
+      "nombre": "Sudadero marrón",
+      "marca": "Decathlon",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 221,
+      "nombre": "Tralla",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 222,
+      "nombre": "Sudadero",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 223,
+      "nombre": "Sudadero",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 224,
+      "nombre": "Sudadero",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 225,
+      "nombre": "Sudadero",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 226,
+      "nombre": "Sudadero",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 227,
+      "nombre": "Sudadero",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 228,
+      "nombre": "Fusta",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 229,
+      "nombre": "Fusta",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 230,
+      "nombre": "Cabezada",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 231,
+      "nombre": "Tijerillas",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 232,
+      "nombre": "Cabezada",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 234,
+      "nombre": "Espuelas",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 235,
+      "nombre": "Espuelas",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 236,
+      "nombre": "Pelham",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 237,
+      "nombre": "Fusta",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 238,
+      "nombre": "Serreta",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 239,
+      "nombre": "Cinchuelo",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 240,
+      "nombre": "Fusta",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 241,
+      "nombre": "Montura salto",
+      "marca": "Voltaire",
+      "precio": 1200,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 242,
+      "nombre": "Montura salto",
+      "marca": "Passier",
+      "precio": 350,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 243,
+      "nombre": "Cincha",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 244,
+      "nombre": "Cincha",
+      "marca": "",
+      "precio": 25,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 245,
+      "nombre": "Cincha",
+      "marca": "",
+      "precio": 25,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 246,
+      "nombre": "Cincha",
+      "marca": "",
+      "precio": 30,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 247,
+      "nombre": "Protectores",
+      "marca": "",
+      "precio": 100,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 248,
+      "nombre": "Cabezada",
+      "marca": "",
+      "precio": 30,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 249,
+      "nombre": "Cabezada de cuadra azul",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 250,
+      "nombre": "Sudadero doma marrón",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 251,
+      "nombre": "Martingala",
+      "marca": "",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 252,
+      "nombre": "Vendas blancas",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 253,
+      "nombre": "Vendas burdeos",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 254,
+      "nombre": "Vendas grises",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 255,
+      "nombre": "Vendas turquesa",
+      "marca": "",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 256,
+      "nombre": "Vendas azul cielo",
+      "marca": "",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 257,
+      "nombre": "Vendas azul marino",
+      "marca": "",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 258,
+      "nombre": "Vendas verdes",
+      "marca": "BR",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 259,
+      "nombre": "Cabezada Nylon Negro",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 260,
+      "nombre": "Cabezada Cuero",
+      "marca": "",
+      "precio": 30,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 261,
+      "nombre": "Frontalera",
+      "marca": "",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 262,
+      "nombre": "Cabezada + Riendas",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 263,
+      "nombre": "Cabezada + Riendas",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 264,
+      "nombre": "Cabezada Bitless",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 265,
+      "nombre": "Cabezada + Riendas (Filete y Bocado)",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 266,
+      "nombre": "Cabezada + Riendas (Filete y Bocado)",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 267,
+      "nombre": "Cabezada + Riendas",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 268,
+      "nombre": "Cabezada",
+      "marca": "",
+      "precio": 15,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 269,
+      "nombre": "Cabezada Cuerda",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 270,
+      "nombre": "Red heno",
+      "marca": "",
+      "precio": 7,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 271,
+      "nombre": "Vendas",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 273,
+      "nombre": "Cabezada",
+      "marca": "",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 274,
+      "nombre": "Cincha",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 276,
+      "nombre": "Bocado",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 277,
+      "nombre": "Tijerillas",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 278,
+      "nombre": "Protectores",
+      "marca": "",
+      "precio": 13,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 279,
+      "nombre": "Protectores",
+      "marca": "",
+      "precio": 17,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 280,
+      "nombre": "Protectores",
+      "marca": "",
+      "precio": 10,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 281,
+      "nombre": "Protectores",
+      "marca": "",
+      "precio": 8,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 282,
+      "nombre": "Protectores",
+      "marca": "",
+      "precio": 12,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 283,
+      "nombre": "Ramal",
+      "marca": "",
+      "precio": 2,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 284,
+      "nombre": "Protector cola",
+      "marca": "",
+      "precio": 7,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 285,
+      "nombre": "Sudadero",
+      "marca": "",
+      "precio": 4,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 287,
+      "nombre": "Funda",
+      "marca": "",
+      "precio": 3,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 288,
+      "nombre": "Salvadorsos",
+      "marca": "",
+      "precio": 20,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 289,
+      "nombre": "Montura",
+      "marca": "",
+      "precio": 300,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 290,
+      "nombre": "Airbag",
+      "marca": "",
+      "precio": 120,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 299,
+      "nombre": "Riendas de colores",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    },
+    {
+      "codigo": 300,
+      "nombre": "Collar",
+      "marca": "",
+      "precio": 5,
+      "vendido": false,
+      "reservado": false
+    }
+  ]
+}

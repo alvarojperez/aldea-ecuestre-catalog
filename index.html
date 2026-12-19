@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mercadillo · Aldea Ecuestre — Catálogo</title>
+<meta name="description" content="Catálogo en directo del mercadillo de Aldea Ecuestre: material de equitación de segunda mano. Busca tu artículo por nombre, marca o código.">
+<meta name="theme-color" content="#2f4f3e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f4f3e'/%3E%3Cpath d='M18 44c4-16 12-24 26-26l-4 8c8 1 12 5 13 11l-6 1c-1-4-3-6-7-7-8 1-13 5-16 13z' fill='%23faf6ef'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="kicker">Mercadillo · Aldea Ecuestre</p>
+    <h1>Material ecuestre,<br>de segunda mano.</h1>
+    <p class="hero-sub">Monturas, cabezadas, mantas, ropa y mucho más, publicados por los propios jinetes del centro. Encuentra tu artículo y apúntalo por su código.</p>
+    <div class="hero-stats" id="heroStats" aria-live="polite">
+      <span class="stat"><strong id="statCount">—</strong> artículos</span>
+      <span class="stat"><strong id="statCats">—</strong> categorías</span>
+      <span class="stat">desde <strong id="statMin">—</strong></span>
+    </div>
+    <p class="live-line"><span class="live-dot" id="liveDot" aria-hidden="true"></span><span id="liveText">Cargando catálogo…</span>
+      <button type="button" class="link-btn" id="refreshBtn">Actualizar</button></p>
+  </div>
+  <svg class="hero-horses" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 96 C 200 70, 420 118, 640 92 S 1020 66, 1200 92 L1200 120 L0 120 Z" fill="rgba(250,246,239,.10)"/>
+    <path d="M0 108 C 260 88, 520 122, 780 100 S 1080 86, 1200 104 L1200 120 L0 120 Z" fill="rgba(250,246,239,.14)"/>
+  </svg>
+</header>
+
+<div class="toolbar-wrap">
+  <div class="toolbar container">
+    <label class="search-box">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      <input id="searchInput" type="search" inputmode="search" autocomplete="off"
+             placeholder="Busca: montura, Zaldi, n.º 241…" aria-label="Buscar en el catálogo">
+      <kbd aria-hidden="true">/</kbd>
+    </label>
+    <div class="filters-row">
+      <label class="select-wrap"><span>Precio</span>
+        <select id="priceSelect" aria-label="Filtrar por precio">
+          <option value="">Todos</option>
+          <option value="0-10">Hasta 10 €</option>
+          <option value="10-25">10–25 €</option>
+          <option value="25-50">25–50 €</option>
+          <option value="50-100">50–100 €</option>
+          <option value="100-999999">100 € o más</option>
+        </select></label>
+      <label class="select-wrap"><span>Orden</span>
+        <select id="sortSelect" aria-label="Ordenar resultados">
+          <option value="codigo">Por código</option>
+          <option value="precio-asc">Precio: de menor a mayor</option>
+          <option value="precio-desc">Precio: de mayor a menor</option>
+          <option value="nombre">Nombre (A–Z)</option>
+        </select></label>
+      <label class="toggle-wrap"><input type="checkbox" id="availToggle"> <span>Solo disponibles</span></label>
+    </div>
+    <nav class="chips" id="categoryChips" aria-label="Categorías"></nav>
+  </div>
+</div>
+
+<main class="container">
+  <div class="results-bar">
+    <p id="resultCount" role="status">Cargando artículos…</p>
+    <button type="button" class="link-btn hidden" id="clearBtn">Limpiar filtros</button>
+  </div>
+  <p class="snapshot-note hidden" id="snapshotNote" role="note"></p>
+  <section class="grid" id="grid" aria-label="Artículos del mercadillo"></section>
+  <div class="empty hidden" id="emptyState">
+    <h2>Nada por aquí</h2>
+    <p>Prueba con otra palabra, o quita algún filtro.</p>
+    <button type="button" class="btn-primary" id="emptyClearBtn">Ver todo el catálogo</button>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <h2>¿Te interesa algo?</h2>
+    <p>Ven a secretaría y di el <strong>código</strong> del artículo (por ejemplo, <strong>n.º 241</strong>). Los precios son los de la etiqueta. Cuando un artículo se vende, lo marcamos en el catálogo para que no pierdas el viaje.</p>
+    <p class="fine">Catálogo sincronizado con la hoja «Mercadillo» de Aldea Ecuestre.
+      <span id="footerUpdated"></span></p>
+  </div>
+</footer>
+
+<dialog id="detailDialog" aria-labelledby="detailName">
+  <button type="button" class="dialog-close" id="dialogClose" aria-label="Cerrar">✕</button>
+  <div id="detailContent"></div>
+</dialog>
+
+<div class="toast hidden" id="toast" role="status"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

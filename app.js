@@ -1,10 +1,8 @@
 "use strict";
-/* Mercadillo · Aldea Ecuestre — catálogo estático con sincronización en directo.
-   Fuente viva: Google Sheets (gviz JSON, sin clave). Respaldo: data.json
-   generado con `npm run sync`. Ver README.md. */
+/* Mercadillo · Aldea Ecuestre — catálogo estático.
+   Los datos llegan en data.json, generado al publicar el sitio
+   (la página nunca conoce la fuente de los datos). Ver README.md. */
 
-const SHEET_ID = "1C3l1aDCSqVg5CtmlWAObKV3Nf9PSH97kR03d1_-GpcI";
-const GVIZ_URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:json&sheet=${encodeURIComponent("Hoja 1")}`;
 const REFRESH_MS = 90_000;
 
 const norm = (s) => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
@@ -49,7 +47,6 @@ const CAT_COLORS = {
 };
 
 /* ---------- Carga de datos ---------- */
-const TRUTHY = new Set(["si", "sí", "x", "✓", "vendido", "sold", "true", "1"]);
 function cleanItem(raw) {
   const codigo = Number(raw.codigo);
   const nombre = String(raw.nombre ?? "").trim();
@@ -64,35 +61,8 @@ function cleanItem(raw) {
   };
 }
 
-async function fetchLive() {
-  const res = await fetch(GVIZ_URL, { cache: "no-store" });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const text = await res.text();
-  const json = JSON.parse(text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1));
-  // Sin headers=0, gviz devuelve las filas ya sin título/cabecera y los
-  // nombres de columna en table.cols[].label (p. ej. "Mercadillo Código").
-  const rows = json.table.rows.map((r) => (r.c || []).map((c) => (c == null ? "" : (c.f ?? c.v ?? ""))));
-  const headers = (json.table.cols || []).map((c) => norm(c.label));
-  const col = (test, fb) => { const i = headers.findIndex(test); return i >= 0 ? i : fb; };
-  const ci = {
-    codigo: col((h) => h.includes("codigo"), 0),
-    nombre: col((h) => h.startsWith("articulo"), 1),
-    marca: col((h) => h === "marca", 3),
-    precio: col((h) => h.startsWith("precio etiqueta"), 4),
-    estado: col((h) => h.includes("vendido") || h === "estado" || h === "sold", -1),
-  };
-  return rows.map((r) => {
-    const estado = ci.estado >= 0 ? norm(r[ci.estado]) : "";
-    return cleanItem({
-      codigo: r[ci.codigo], nombre: r[ci.nombre],
-      marca: r[ci.marca], precio: r[ci.precio],
-      vendido: TRUTHY.has(estado), reservado: estado === "reservado",
-    });
-  }).filter(Boolean);
-}
-
 async function fetchSnapshot() {
-  const res = await fetch("data.json", { cache: "no-store" });
+  const res = await fetch(`data.json?v=${Date.now()}`, { cache: "no-store" });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const data = await res.json();
   return { items: data.items.map(cleanItem).filter(Boolean), updatedAt: data.updatedAt };
@@ -131,13 +101,12 @@ function filtered() {
 function renderStats() {
   const when = lastUpdate ? lastUpdate.toLocaleString("es-ES", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "";
   $("liveText").textContent = liveOk
-    ? `En directo desde la hoja del mercadillo · ${when}`
-    : `Copia guardada del ${when} · pulsa Actualizar para reintentar`;
+    ? (when ? `Actualizado el ${when}` : "Catálogo actualizado")
+    : (when ? `Sin actualizar desde el ${when} · pulsa Actualizar` : "No se ha podido cargar el catálogo · pulsa Actualizar");
   $("liveDot").className = "live-dot " + (liveOk ? "on" : "off");
-  $("footerUpdated").textContent = when ? `Última sincronización: ${when}.` : "";
   const note = $("snapshotNote");
   if (!liveOk && items.length) {
-    note.textContent = "Ahora mismo no podemos contactar con la hoja en directo; estás viendo la última copia guardada. Los artículos marcados como vendidos pueden variar: pregunta el código en el mercadillo.";
+    note.textContent = "Ahora mismo no podemos actualizar el catálogo; es posible que algún artículo vendido aún aparezca disponible. Pregunta el código en el mercadillo.";
     note.classList.remove("hidden");
   } else note.classList.add("hidden");
 }
@@ -227,16 +196,14 @@ function toast(msg) {
 
 async function load({ initial = false } = {}) {
   try {
-    items = await fetchLive();
-    if (items.length < 10) throw new Error("Respuesta inesperada de la hoja");
-    liveOk = true; lastUpdate = new Date();
+    const snap = await fetchSnapshot();
+    if (snap.items.length < 10) throw new Error("Datos del catálogo incompletos");
+    items = snap.items;
+    lastUpdate = snap.updatedAt ? new Date(snap.updatedAt) : new Date();
+    liveOk = true;
   } catch {
-    if (!items.length || initial) {
-      const snap = await fetchSnapshot().catch(() => ({ items: [], updatedAt: null }));
-      items = snap.items; lastUpdate = snap.updatedAt ? new Date(snap.updatedAt) : null;
-    }
     liveOk = false;
-    if (initial && !items.length) lastUpdate = new Date();
+    if (!items.length) lastUpdate = null;
   }
   renderStats(); render();
   maybeOpenFromURL();

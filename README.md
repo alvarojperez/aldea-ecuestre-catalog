@@ -9,12 +9,16 @@ abrirse desde un código QR en el móvil.
 
 ## Cómo funciona
 
-- **Sincronización en directo.** La página lee la hoja directamente desde el
-  navegador (endpoint `gviz` de Google, sin clave ni servidor intermedio) al
-  abrirla y cada 90 segundos. Sin conexión con Google, usa la copia guardada
-  `data.json` y avisa en la propia página.
-- **Copia guardada.** `npm run sync` descarga la hoja y regenera `data.json`.
-  Sirve de respaldo y de foto fija si algún día la hoja deja de ser pública.
+- **Datos al publicar, nunca en el navegador.** GitHub Actions descarga la
+  hoja en cada despliegue (`scripts/sync.mjs`, con el identificador como
+  secreto `GOOGLE_SHEET_ID`) y la página solo recibe `data.json`. Ni la
+  dirección de la hoja ni el *Precio mínimo* llegan nunca al navegador de
+  quien visita el catálogo. Los despliegues ocurren en cada `push` y, de
+  forma automática, **cada ~15 minutos** (`schedule` del workflow), así que
+  los cambios en la hoja tardan como mucho ese rato en aparecer.
+- **Copia guardada.** `npm run sync` regenera `data.json` en local (ver
+  «Desarrollo local»); el `data.json` del repositorio sirve de respaldo si
+  el secreto no estuviera disponible.
 - **Qué se muestra:** código (`n.º …`), artículo, marca y *Precio etiqueta*.
   **No** se muestran el propietario (privacidad, a petición) ni el
   *Precio mínimo* (dato interno: el script de sincronización lo elimina, y la
@@ -38,8 +42,9 @@ abrirse desde un código QR en el móvil.
 2. Cuando se venda un artículo, escribe **`SÍ`** en su fila
    (también valen `x`, `✓`, `vendido`…).
 3. El catálogo lo mostrará con la insignia **VENDIDO**, atenuado y al final
-   de los resultados, como muy tarde al cabo de ~90 s de abrir la página
-   (quien lo consulta puede ocultarlos con «Solo disponibles»).
+   de los resultados, en cuanto ocurra el siguiente despliegue automático
+   (~15 min; para forzarlo, en GitHub: *Actions → Deploy catalog… → Run
+   workflow*). Quien lo consulta puede ocultarlos con «Solo disponibles».
    Para un artículo apartado, escribe **`Reservado`** y saldrá con la
    insignia «Reservado».
 
@@ -52,8 +57,8 @@ duplicarlas.
 Sin dependencias (Node ≥ 18 solo para los scripts):
 
 ```bash
-npm run sync   # regenera data.json desde la hoja
-npm run dev    # http://localhost:8138
+GOOGLE_SHEET_ID=<id-de-la-hoja> npm run sync   # regenera data.json
+npm run dev                                     # http://localhost:8138
 ```
 
 ## Publicar (gratis)
@@ -63,9 +68,10 @@ que funciona en cualquier hosting estático:
 
 - **GitHub Pages (en uso):** repositorio público
   `alvarojperez/aldea-ecuestre-catalog`, publicado con GitHub Actions
-  (`.github/workflows/pages.yml`). Cada `push` a `main` publica la nueva
-  versión. Ojo: si el repositorio volviera a privado, Pages dejaría de
-  funcionar en el plan gratuito.
+  (`.github/workflows/pages.yml`). Cada `push` a `main` —y cada ~15 min en
+  automático— regenera los datos y publica la nueva versión. Ojo: si el
+  repositorio volviera a privado, Pages dejaría de funcionar en el plan
+  gratuito.
 - **Cloudflare Pages:** `npx wrangler login` y después
   `npx wrangler pages deploy . --project-name aldea-ecuestre-catalog`
   (configuración incluida en `wrangler.toml`).

@@ -1,13 +1,15 @@
 #!/usr/bin/env node
-// Regenera data.json (copia guardada) desde la hoja pública de Google Sheets.
-// Uso: npm run sync   (o: node scripts/sync.mjs)
+// Regenera data.json desde la hoja pública de Google Sheets (solo en build).
+// El identificador va por entorno (secreto en GitHub Actions) para que la
+// página publicada no contenga la dirección de la hoja.
+// Uso local:  GOOGLE_SHEET_ID=<id> npm run sync
 // No incluye "Precio mínimo" (dato interno) ni el propietario (privacidad):
 // el catálogo público solo muestra artículo, marca, precio y código.
 import { writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
-export const SHEET_ID = "1C3l1aDCSqVg5CtmlWAObKV3Nf9PSH97kR03d1_-GpcI";
+export const SHEET_ID = process.env.GOOGLE_SHEET_ID || "";
 const CSV_URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/export?format=csv&gid=0`;
 
 const norm = (s) =>
@@ -85,6 +87,7 @@ export function rowsToItems(rows) {
 }
 
 async function main() {
+  if (!SHEET_ID) throw new Error("Falta GOOGLE_SHEET_ID (el id de la hoja, entre /d/ y /edit en su URL).");
   const res = await fetch(CSV_URL, { headers: { "user-agent": "Mozilla/5.0" } });
   if (!res.ok) throw new Error(`HTTP ${res.status} al descargar la hoja. ¿Sigue pública ("Cualquiera con el enlace")?`);
   const text = await res.text();

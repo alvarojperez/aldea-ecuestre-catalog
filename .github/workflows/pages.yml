@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # Los datos se regeneran al desplegar; la página nunca ve la fuente.
+    - cron: "*/15 * * * *"
 
 permissions:
   contents: read
@@ -23,6 +26,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Sincronizar catálogo
+        env:
+          GOOGLE_SHEET_ID: ${{ secrets.GOOGLE_SHEET_ID }}
+        run: node scripts/sync.mjs
       - name: Preparar el sitio
         run: |
           mkdir -p _site

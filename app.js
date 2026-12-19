@@ -177,6 +177,21 @@ function render() {
   renderChips();
 }
 
+async function copiarTexto(texto) {
+  try { await navigator.clipboard.writeText(texto); return true; } catch { /* sigue abajo */ }
+  try {
+    const ta = document.createElement("textarea");
+    ta.value = texto;
+    ta.setAttribute("readonly", "");
+    ta.style.cssText = "position:fixed;top:0;left:0;opacity:0";
+    document.body.appendChild(ta);
+    ta.select(); ta.setSelectionRange(0, texto.length);
+    const ok = document.execCommand("copy");
+    ta.remove();
+    return ok;
+  } catch { return false; }
+}
+
 function openDetail(item, push = true) {
   const estado = item.vendido ? "Vendido" : item.reservado ? "Reservado" : "Disponible";
   const badge = item.vendido ? `<span class="badge sold">Vendido</span>` : item.reservado ? `<span class="badge reserved">Reservado</span>` : "";
@@ -198,7 +213,7 @@ function openDetail(item, push = true) {
         ? "<strong>Este artículo ya se ha vendido.</strong> Gracias por tu interés; échale un ojo a otros artículos parecidos en el catálogo."
         : `Para conseguirlo, pregunta en el mercadillo por el <strong>código n.º ${item.codigo}</strong>. El precio es el de la etiqueta.`}</p>
       <div class="detail-actions">
-        <button type="button" class="btn-share" id="shareBtn">Compartir enlace</button>
+        <button type="button" class="btn-share" id="shareBtn">Copiar enlace</button>
         <button type="button" class="btn-ghost" id="detailClose2">Volver al catálogo</button>
       </div>
     </div>`;
@@ -207,13 +222,14 @@ function openDetail(item, push = true) {
   $("detailClose2").addEventListener("click", () => dlg.close());
   $("shareBtn").addEventListener("click", async () => {
     const url = `${location.origin}${location.pathname}?n=${item.codigo}`;
-    try {
-      if (navigator.share) { await navigator.share({ title: `Mercadillo Aldea Ecuestre — ${item.nombre}`, text: `${item.nombre} · n.º ${item.codigo} · ${fmtPrice(item.precio)}`, url }); return; }
-      throw new Error("no-web-share");
-    } catch {
-      try { await navigator.clipboard.writeText(url); toast("Enlace copiado: " + url); }
-      catch { toast(url); }
+    // Solo la URL: en macOS/iOS, compartir con title/text mezcla el
+    // enlace con el texto (llega "…?n=1 Chaqueta…") y deja de servir.
+    if (await copiarTexto(url)) { toast("Enlace copiado"); return; }
+    if (navigator.share) {
+      try { await navigator.share({ url }); return; }
+      catch (e) { if (e?.name === "AbortError") return; }
     }
+    toast(url);
   });
   if (push) history.replaceState(null, "", `?n=${item.codigo}`);
 }

@@ -13,25 +13,6 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="hero">
-  <div class="hero-inner">
-    <p class="kicker">Mercadillo · Aldea Ecuestre</p>
-    <h1>Material ecuestre,<br>de segunda mano.</h1>
-    <p class="hero-sub">Monturas, cabezadas, mantas, ropa y mucho más, publicados por los propios jinetes del centro. Encuentra tu artículo y apúntalo por su código.</p>
-    <div class="hero-stats" id="heroStats" aria-live="polite">
-      <span class="stat"><strong id="statCount">—</strong> artículos</span>
-      <span class="stat"><strong id="statCats">—</strong> categorías</span>
-      <span class="stat">desde <strong id="statMin">—</strong></span>
-    </div>
-    <p class="live-line"><span class="live-dot" id="liveDot" aria-hidden="true"></span><span id="liveText">Cargando catálogo…</span>
-      <button type="button" class="link-btn" id="refreshBtn">Actualizar</button></p>
-  </div>
-  <svg class="hero-horses" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 96 C 200 70, 420 118, 640 92 S 1020 66, 1200 92 L1200 120 L0 120 Z" fill="rgba(250,246,239,.10)"/>
-    <path d="M0 108 C 260 88, 520 122, 780 100 S 1080 86, 1200 104 L1200 120 L0 120 Z" fill="rgba(250,246,239,.14)"/>
-  </svg>
-</header>
-
 <div class="toolbar-wrap">
   <div class="toolbar container">
     <label class="search-box">
@@ -66,7 +47,11 @@
 <main class="container">
   <div class="results-bar">
     <p id="resultCount" role="status">Cargando artículos…</p>
-    <button type="button" class="link-btn hidden" id="clearBtn">Limpiar filtros</button>
+    <div class="results-side">
+      <span class="live-line"><span class="live-dot" id="liveDot" aria-hidden="true"></span><span id="liveText">Cargando catálogo…</span></span>
+      <button type="button" class="link-btn" id="refreshBtn">Actualizar</button>
+      <button type="button" class="link-btn hidden" id="clearBtn">Limpiar filtros</button>
+    </div>
   </div>
   <p class="snapshot-note hidden" id="snapshotNote" role="note"></p>
   <section class="grid" id="grid" aria-label="Artículos del mercadillo"></section>
@@ -80,7 +65,7 @@
 <footer class="footer">
   <div class="container">
     <h2>¿Te interesa algo?</h2>
-    <p>Ven a secretaría y di el <strong>código</strong> del artículo (por ejemplo, <strong>n.º 241</strong>). Los precios son los de la etiqueta. Cuando un artículo se vende, lo marcamos en el catálogo para que no pierdas el viaje.</p>
+    <p>Pregunta en el mercadillo por el <strong>código</strong> del artículo (por ejemplo, <strong>n.º 241</strong>). Los precios son los de la etiqueta. Cuando un artículo se vende, lo marcamos en el catálogo para que no pierdas el viaje.</p>
     <p class="fine">Catálogo sincronizado con la hoja «Mercadillo» de Aldea Ecuestre.
       <span id="footerUpdated"></span></p>
   </div>

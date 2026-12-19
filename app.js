@@ -23,38 +23,30 @@ function parsePrice(v) {
 /* ---------- Categorías (inferidas del nombre del artículo) ---------- */
 const CATEGORY_RULES = [
   ["Monturas", ["montura", "monturero", "bareback", "estribos", "acciones"]],
-  ["Cabezadas y riendas", ["cabezada", "riendas", "ramal", "frontalera", "serreta", "martingala", "petral", "pecho", "collar", "alemanas"]],
-  ["Bocados y filetes", ["filete", "bocado", "pelham", "portugues", "pasalenguas", "olivas", "cazuelas", "embocadura", "elevador", "llaves", "palillos"]],
+  ["Cabezadas y riendas", ["cabezada", "riendas", "ramal", "frontalera", "serreta", "martingala", "petral", "pecho", "collar", "alemanas", "orejeras"]],
+  ["Filetes y bocados", ["filete", "bocado", "pelham", "portugues", "pasalenguas", "olivas", "cazuelas", "embocadura", "elevador", "llaves", "palillos"]],
   ["Cinchas", ["cinchuelo", "cincha"]],
   ["Sudaderos y mantas", ["sudadero", "sudaderos", "suadero", "suero", "salva cruz", "manta", "camisa nylon"]],
-  ["Protecciones", ["protector", "campana", "vendas", "venda", "panos", "orejeras", "salvador"]],
-  ["Jinete", ["chaqueta", "chaleco", "pantalon", "sudadera", "botas", "espuela", "airbag", "guante", "casco", "gorra"]],
-  ["Cuadra y manejo", ["cubo", "cazo", "cepillo", "red de", "red heno", "mascara", "organizador", "fustero", "tralla", "fusta", "tijerilla", "pelota", "funda"]],
+  ["Protecciones", ["protector", "campana", "vendas", "venda", "panos", "salvador"]],
+  ["Jinete", ["chaqueta", "chaleco", "pantalon", "sudadera", "botas", "espuela", "airbag", "guante", "casco", "gorra", "fusta", "tralla"]],
+  ["Cuadra", ["cubo", "cazo", "cepillo", "red de", "red heno", "mascara", "organizador", "fustero", "tijerilla", "pelota", "funda"]],
 ];
 function categoryOf(item) {
   const n = norm(item.nombre);
+  // Lo que empieza por "Protector…" es una protección aunque lleve cincha
+  // (p. ej. "Protector de cola azul con cincha"); y al revés con las cinchas.
+  if (n.startsWith("protector")) return "Protecciones";
+  if (n.startsWith("cincha") || n.startsWith("cinchuelo")) return "Cinchas";
   for (const [cat, keys] of CATEGORY_RULES) if (keys.some((k) => n.includes(k))) return cat;
   return "Otros";
 }
 
-const TONES = {
-  "Monturas": ["#7c4f2a", "#a97644"], "Cabezadas y riendas": ["#33506b", "#5d84a6"],
-  "Bocados y filetes": ["#5d6e46", "#8aa06a"], "Cinchas": ["#6b3a4a", "#9c657d"],
-  "Sudaderos y mantas": ["#2e6b6b", "#4d9191"], "Protecciones": ["#8a6d2a", "#bb9b4a"],
-  "Jinete": ["#4a3f6b", "#77689f"], "Cuadra y manejo": ["#5b5b52", "#8b8b7d"], "Otros": ["#6e5a44", "#977d63"],
+// Color sólido por categoría: solo tiñe el punto junto al nombre de la sección.
+const CAT_COLORS = {
+  "Monturas": "#a97644", "Cabezadas y riendas": "#5d84a6", "Filetes y bocados": "#7d9159",
+  "Cinchas": "#9c657d", "Sudaderos y mantas": "#4d9191", "Protecciones": "#bb9b4a",
+  "Jinete": "#77689f", "Cuadra": "#8b8b7d", "Otros": "#977d63",
 };
-const ICONS = {
-  "Monturas": '<path d="M10 42c3-13 11-21 22-21s19 8 22 21"/><path d="M8 42h48v8H8z"/><path d="M32 21v21"/><circle cx="32" cy="50" r="4"/>',
-  "Cabezadas y riendas": '<path d="M22 8v26M42 8v26M22 18h20M22 30h20"/><circle cx="18" cy="40" r="6"/><circle cx="46" cy="40" r="6"/><path d="M24 40h16"/>',
-  "Bocados y filetes": '<path d="M14 32h36"/><circle cx="12" cy="32" r="7"/><circle cx="52" cy="32" r="7"/><circle cx="32" cy="32" r="4"/><path d="M32 18v8M28 42h8"/>',
-  "Cinchas": '<rect x="25" y="7" width="14" height="50" rx="4"/><rect x="28" y="16" width="8" height="9" rx="2"/><path d="M25 34h14M25 44h14"/>',
-  "Sudaderos y mantas": '<path d="M12 24c7-6 33-6 40 0v18c-7 6-33 6-40 0z"/><path d="M12 34h40M20 44c4 3 20 3 24 0"/>',
-  "Protecciones": '<path d="M20 8v34a8 8 0 0 0 16 0V12"/><path d="M36 14v30a7 7 0 0 0 14 0V20"/><path d="M20 22h16M21 32h14"/>',
-  "Jinete": '<path d="M26 8l-12 6-4 16 8 2v24h28V32l8-2-4-16-12-6a6 6 0 0 1-12 0z"/><path d="M32 14v42"/>',
-  "Cuadra y manejo": '<path d="M18 26h28l-3 26H21z"/><path d="M18 26c0-10 28-10 28 0"/><path d="M24 38h16"/>',
-  "Otros": '<path d="M20 54V28a12 12 0 0 1 24 0v26"/><circle cx="20" cy="50" r="3"/><circle cx="32" cy="18" r="3"/><circle cx="44" cy="50" r="3"/>',
-};
-const icon = (cat) => `<svg viewBox="0 0 64 64" aria-hidden="true">${ICONS[cat] || ICONS.Otros}</svg>`;
 
 /* ---------- Carga de datos ---------- */
 const TRUTHY = new Set(["si", "sí", "x", "✓", "vendido", "sold", "true", "1"]);
@@ -137,10 +129,6 @@ function filtered() {
 }
 
 function renderStats() {
-  const priced = items.map((i) => i.precio).filter((p) => p != null);
-  $("statCount").textContent = items.length;
-  $("statCats").textContent = new Set(items.map((i) => i.categoria)).size;
-  $("statMin").textContent = priced.length ? fmtPrice(Math.min(...priced)) : "—";
   const when = lastUpdate ? lastUpdate.toLocaleString("es-ES", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "";
   $("liveText").textContent = liveOk
     ? `En directo desde la hoja del mercadillo · ${when}`
@@ -149,7 +137,7 @@ function renderStats() {
   $("footerUpdated").textContent = when ? `Última sincronización: ${when}.` : "";
   const note = $("snapshotNote");
   if (!liveOk && items.length) {
-    note.textContent = "Ahora mismo no podemos contactar con la hoja en directo; estás viendo la última copia guardada. Los artículos marcados como vendidos pueden variar: pregunta el código en secretaría.";
+    note.textContent = "Ahora mismo no podemos contactar con la hoja en directo; estás viendo la última copia guardada. Los artículos marcados como vendidos pueden variar: pregunta el código en el mercadillo.";
     note.classList.remove("hidden");
   } else note.classList.add("hidden");
 }
@@ -164,17 +152,17 @@ function renderChips() {
 }
 
 function cardHTML(i) {
-  const [a, b] = TONES[i.categoria] || TONES.Otros;
   const badge = i.vendido ? `<span class="badge sold">Vendido</span>` : i.reservado ? `<span class="badge reserved">Reservado</span>` : "";
-  return `<article class="card ${i.vendido ? "is-sold" : ""}" data-codigo="${i.codigo}" tabindex="0" role="button"
+  return `<article class="card ${i.vendido ? "is-sold" : ""}" style="--cat:${CAT_COLORS[i.categoria] || CAT_COLORS.Otros}" data-codigo="${i.codigo}" tabindex="0" role="button"
       aria-label="${esc(i.nombre)}, código ${i.codigo}, ${fmtPrice(i.precio)}${i.vendido ? ", vendido" : ""}">
-    <div class="tile" style="--ta:${a};--tb:${b}"><span class="code-chip">n.º ${i.codigo}</span>${badge}${icon(i.categoria)}</div>
-    <div class="card-body">
-      <span class="card-cat">${esc(i.categoria)}</span>
-      <p class="card-name">${esc(i.nombre)}</p>
-      ${i.marca ? `<p class="card-brand">${esc(i.marca)}</p>` : ""}
-      <div class="card-meta"><span class="card-price">${fmtPrice(i.precio)}</span></div>
-    </div></article>`;
+    <div class="card-top">
+      <span class="card-cat"><span class="cat-dot" aria-hidden="true"></span>${esc(i.categoria)}</span>
+      <span class="card-top-right">${badge}<span class="code-chip">n.º ${i.codigo}</span></span>
+    </div>
+    <p class="card-name">${esc(i.nombre)}</p>
+    ${i.marca ? `<p class="card-brand">${esc(i.marca)}</p>` : ""}
+    <div class="card-meta"><span class="card-price">${fmtPrice(i.precio)}</span></div>
+  </article>`;
 }
 
 function render() {
@@ -191,13 +179,14 @@ function render() {
 }
 
 function openDetail(item, push = true) {
-  const [a, b] = TONES[item.categoria] || TONES.Otros;
   const estado = item.vendido ? "Vendido" : item.reservado ? "Reservado" : "Disponible";
+  const badge = item.vendido ? `<span class="badge sold">Vendido</span>` : item.reservado ? `<span class="badge reserved">Reservado</span>` : "";
   $("detailContent").innerHTML = `
-    <div class="tile detail-tile" style="--ta:${a};--tb:${b}"><span class="code-chip">n.º ${item.codigo}</span>
-      ${item.vendido ? `<span class="badge sold">Vendido</span>` : item.reservado ? `<span class="badge reserved">Reservado</span>` : ""}${icon(item.categoria)}</div>
-    <div class="detail-body">
-      <span class="card-cat">${esc(item.categoria)}</span>
+    <div class="detail-body" style="--cat:${CAT_COLORS[item.categoria] || CAT_COLORS.Otros}">
+      <div class="card-top">
+        <span class="card-cat"><span class="cat-dot" aria-hidden="true"></span>${esc(item.categoria)}</span>
+        <span class="card-top-right">${badge}<span class="code-chip">n.º ${item.codigo}</span></span>
+      </div>
       <h2 id="detailName">${esc(item.nombre)}</h2>
       <p class="detail-price">${fmtPrice(item.precio)}</p>
       <dl class="detail-rows">
@@ -208,7 +197,7 @@ function openDetail(item, push = true) {
       </dl>
       <p class="detail-note">${item.vendido
         ? "<strong>Este artículo ya se ha vendido.</strong> Gracias por tu interés; échale un ojo a otros artículos parecidos en el catálogo."
-        : `Para conseguirlo, pregunta en secretaría por el <strong>código n.º ${item.codigo}</strong>. El precio es el de la etiqueta.`}</p>
+        : `Para conseguirlo, pregunta en el mercadillo por el <strong>código n.º ${item.codigo}</strong>. El precio es el de la etiqueta.`}</p>
       <div class="detail-actions">
         <button type="button" class="btn-share" id="shareBtn">Compartir enlace</button>
         <button type="button" class="btn-ghost" id="detailClose2">Volver al catálogo</button>

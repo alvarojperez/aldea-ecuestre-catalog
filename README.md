@@ -26,9 +26,11 @@ abrirse desde un código QR en el móvil.
   (filas de reserva como las de «Virginia» o códigos sin artículo).
 - **Categorías:** la hoja no tiene columna de categoría, así que se infieren
   del nombre del artículo con las reglas de palabras clave de
-  `CATEGORY_RULES` en `app.js` (Monturas, Cabezadas y riendas, Bocados y
-  filetes, Cinchas, Sudaderos y mantas, Protecciones, Jinete, Cuadra y
-  manejo, Otros). Para ajustar una categoría, añade la palabra a su regla.
+  `CATEGORY_RULES` en `app.js` (Monturas, Cabezadas y riendas, Filetes y
+  bocados, Cinchas, Sudaderos y mantas, Protecciones, Jinete —ropa, botas y
+  fustas del jinete—, Cuadra y Otros). Para ajustar una categoría, añade la
+  palabra a su regla; lo que empieza por «Protector…» cuenta siempre como
+  Protección y lo que empieza por «Cincha» como Cincha.
 
 ## Marcar un artículo como vendido
 
@@ -72,7 +74,9 @@ que funciona en cualquier hosting estático:
 
 ## Código QR
 
-`qr-poster.html` es un cartel imprimible con el código QR y la dirección del
-catálogo; ábrelo en el navegador e imprímelo (o guárdalo como PDF) para
-colocarlo en el centro. El QR apunta a la URL pública de arriba: si la
-dirección cambia, regenera el QR con esa URL y vuelve a imprimir el cartel.
+El cartel imprimible con el código QR está en **`qr-poster.html`** y también
+en la dirección corta **`/q`** (`q.html`, mismo contenido; en GitHub Pages
+`/q` sirve `q.html`). Ábrelo en el navegador e imprímelo (o guárdalo como
+PDF) para colocarlo en el centro. El QR apunta a la URL pública de arriba:
+si la dirección cambia, regenera el QR con esa URL y vuelve a imprimir el
+cartel (y actualiza las dos copias del cartel).

@@ -59,8 +59,11 @@ npm run dev    # http://localhost:8138
 La web es estática (`index.html`, `styles.css`, `app.js`, `data.json`), así
 que funciona en cualquier hosting estático:
 
-- **GitHub Pages (en uso):** repositorio `alvarojperez/aldea-ecuestre-catalog`
-  con Pages desde la rama `main`. Cada `push` publica la nueva versión.
+- **GitHub Pages (en uso):** repositorio público
+  `alvarojperez/aldea-ecuestre-catalog`, publicado con GitHub Actions
+  (`.github/workflows/pages.yml`). Cada `push` a `main` publica la nueva
+  versión. Ojo: si el repositorio volviera a privado, Pages dejaría de
+  funcionar en el plan gratuito.
 - **Cloudflare Pages:** `npx wrangler login` y después
   `npx wrangler pages deploy . --project-name aldea-ecuestre-catalog`
   (configuración incluida en `wrangler.toml`).
